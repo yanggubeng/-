@@ -1,0 +1,6 @@
+{
+  "name": "QueueFlow - 智能预约取号系统",
+  "description": "一个专业的排队预约取号系统，支持扫码填单、实时排队查询及后台管理功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
